@@ -15,8 +15,14 @@ Potřebuješ Android 8.0 nebo novější. Verze pro iPhone zatím není.
 
 V tomhle repozitáři je jen popis a appka ke stažení, ne zdrojový kód.
 
+## Licence
+
+Zdarma pro osobní, nekomerční použití. Není to open source. Provozovatel může časem nabídnout dobrovolné nákupy v aplikaci, teď žádné nejsou. Celé znění: [LICENSE.md](LICENSE.md).
+
 ---
 
 ## In English
 
 Quests with friends on a map: an Android app to agree on what to do and then walk there. Chillex is open to private testers only for now and asks for a key when first opened. Download the `.apk` from [Releases](https://github.com/jsemborec1234567890-coder/chillex/releases/latest) on your phone and open it. Needs Android 8.0 or newer; there is no iPhone version yet. This repository holds the description and the app, not the source code.
+
+Free for personal, non-commercial use; not open source. The operator may offer optional purchases in the app later; there are none now. Full text: [LICENSE.md](LICENSE.md).
