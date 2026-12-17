@@ -1,0 +1,21 @@
+# Chillex
+
+Questy s přáteli na mapě. Appka pro Android, se kterou se domluvíte, co podniknete, a pak tam rovnou dojdete.
+
+- **Questy:** místo, čas, seznam věcí a kdo jde
+- **Skupiny a chat** pro partu
+- **Pěší navigace:** živá poloha, trasa, kroky a odhad kalorií. Trasu počítá telefon a Chillex tvoji polohu z navigace nedostane.
+
+## Stažení
+
+Chillex je zatím jen pro soukromé testery a při prvním spuštění chce klíč. První verze ke stažení se chystá. Až vyjde, bude tady v **Releases**.
+
+Potřebuješ Android 8.0 nebo novější. Verze pro iPhone zatím není.
+
+V tomhle repozitáři je jen popis a appka ke stažení, ne zdrojový kód.
+
+---
+
+## In English
+
+Quests with friends on a map: an Android app to agree on what to do and then walk there. Chillex is open to private testers only for now and asks for a key when first opened. The first download is being prepared and will appear under **Releases**. Needs Android 8.0 or newer; there is no iPhone version yet. This repository holds the description and the app, not the source code.
