@@ -5,6 +5,7 @@ Questy s přáteli na mapě. Appka pro Android, se kterou se domluvíte, co podn
 - **Questy:** místo, čas, seznam věcí a kdo jde
 - **Skupiny a chat** pro partu
 - **Pěší navigace:** živá poloha, trasa, kroky a odhad kalorií. Trasu počítá telefon a Chillex tvoji polohu z navigace nedostane.
+- **Sbírání a shop:** venku sbíráš herní mince a kupuješ za ně bannery a styly. Zapneš si ho sám; Chillex pak dostane jen čtverec mapy asi 1 km, ve kterém jsi.
 
 ## Stažení
 
