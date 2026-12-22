@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jsemborec1234567890-coder.github.io/chillex/sitemap.xml
